@@ -1,0 +1,49 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+dist/
+build/
+*.egg-info/
+
+# Runtime databases and generated local state
+data/dev/
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw and processed datasets are reproducible / too large for GitHub.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/knowledge_base/
+!data/processed/knowledge_base/.gitkeep
+!data/processed/conversation_cases/
+!data/processed/conversation_cases/.gitkeep
+!data/processed/tool_eval/
+!data/processed/tool_eval/.gitkeep
+!data/processed/db_seed/
+!data/processed/db_seed/.gitkeep
+data/eval/*
+!data/eval/.gitkeep
+
+# Model weights and vector indexes
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.faiss
+
+# Logs and temporary artifacts
+*.log
+*.tmp
+*.tgz
+*.tar.gz
